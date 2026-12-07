@@ -84,6 +84,42 @@ button,a,input,textarea{font:inherit}.grain{position:fixed;inset:0;pointer-event
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:680px){.cards{grid-template-columns:1fr}.card{min-height:270px}.corner{font-size:45px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+  /* Wedding dress palettes */
+.dress-code {
+  margin-top: 20px;
+  text-align: center;
+  padding: 12px;
+}
+
+.dress-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  color: var(--wine);
+  margin-bottom: 12px;
+}
+
+.palette {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 62px;
+  font-size: 10px;
+}
+
+.swatch i {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #bba98f;
+}
 </style>
 </head>
 <body>
@@ -121,9 +157,32 @@ button,a,input,textarea{font:inherit}.grain{position:fixed;inset:0;pointer-event
 <section class="events" id="celebrations">
   <div class="head reveal"><div class="section-kicker">Save the dates</div><h2>Wedding Celebrations</h2></div>
   <div class="cards">
-    <article class="card reveal"><div class="cardtop"><span>Pre-wedding celebration</span><b>01</b></div><h3>Haldi Function</h3><div class="date">26 December</div><span class="time">9:00 AM – 2:00 PM</span><div class="venue">Bekal Village Celebria</div><p class="desc">A joyful morning filled with colour, laughter and beautiful memories.</p><div class="card-symbol">🌼</div></article>
-    <article class="card reveal"><div class="cardtop"><span>Evening celebration</span><b>02</b></div><h3>Sangeeth Night</h3><div class="date">26 December</div><span class="time">6:00 PM onwards</span><div class="venue">At the Bride’s Home</div><p class="desc">An evening of music, dance, sparkle and celebration. Let’s make memories that shine forever.</p><div class="card-symbol">♫</div></article>
-    <article class="card reveal"><div class="cardtop"><span>The sacred wedding</span><b>03</b></div><h3>Guruvayur Kalyanam</h3><div class="date">30 December</div><span class="time">Muhurtham · 6:00 AM – 8:00 AM</span><div class="venue">Guruvayur Sree Krishna Temple</div><p class="desc">With the divine blessings of Lord Guruvayurappan, we unite in marriage in the sacred presence of the Lord.</p><div class="card-symbol">🪔</div></article>
+    <article class="card reveal"><div class="cardtop"><span>Pre-wedding celebration</span><b>01</b></div><h3>Haldi Function</h3><div class="date">26 December</div><span class="time">9:00 AM – 2:00 PM</span><div class="venue">Bekal Village Celebria</div><p class="desc">A joyful morning filled with colour, laughter and beautiful memories.</p><div class="dress-code">
+  <div class="dress-title">Haldi Dress Palette</div>
+  <div class="palette">
+    <div class="swatch"><i style="background:#F4B6C2"></i><span>Blush Pink</span></div>
+    <div class="swatch"><i style="background:#D98A9B"></i><span>Rose Pink</span></div>
+    <div class="swatch"><i style="background:#FADADD"></i><span>Pastel Pink</span></div>
+    <div class="swatch"><i style="background:#B5C99A"></i><span>Pistachio Green</span></div>
+  </div>
+</div><div class="card-symbol">🌼</div></article>
+    <article class="card reveal"><div class="cardtop"><span>Evening celebration</span><b>02</b></div><h3>Sangeeth Night</h3><div class="date">26 December</div><span class="time">6:00 PM onwards</span><div class="venue">At the Bride’s Home</div><p class="desc">An evening of music, dance, sparkle and celebration. Let’s make memories that shine forever.</p><div class="dress-code">
+  <div class="dress-title">Sangeeth Dress Palette</div>
+  <div class="palette">
+    <div class="swatch"><i style="background:#111111"></i><span>Black</span></div>
+    <div class="swatch"><i style="background:#244B38"></i><span>Dark Green</span></div>
+    <div class="swatch"><i style="background:#800020"></i><span>Burgundy</span></div>
+    <div class="swatch"><i style="background:#54205F"></i><span>Deep Purple</span></div>
+  </div>
+</div><div class="card-symbol">♫</div></article>
+    <article class="card reveal"><div class="cardtop"><span>The sacred wedding</span><b>03</b></div><h3>Guruvayur Kalyanam</h3><div class="date">30 December</div><span class="time">Muhurtham · 6:00 AM – 8:00 AM</span><div class="venue">Guruvayur Sree Krishna Temple</div><p class="desc">With the divine blessings of Lord Guruvayurappan, we unite in marriage in the sacred presence of the Lord.</p><div class="dress-code">
+  <div class="dress-title">Traditional Dress Palette</div>
+  <div class="palette">
+    <div class="swatch"><i style="background:#FFFFF0"></i><span>Ivory</span></div>
+    <div class="swatch"><i style="background:#FFFFFF"></i><span>White</span></div>
+    <div class="swatch"><i style="background:#D4AF37"></i><span>Gold</span></div>
+  </div>
+</div><div class="card-symbol">🪔</div></article>
     <article class="card reveal"><div class="cardtop"><span>Celebrate with us</span><b>04</b></div><h3>Wedding Reception</h3><div class="date">2 January</div><span class="time">11:00 AM – 4:00 PM</span><div class="venue">Ashirvad Auditorium, Poinachi</div><p class="desc">Join us for a joyful gathering and shower the newlyweds with your love and blessings.</p><div class="card-symbol">✧</div></article>
   </div>
 </section>
